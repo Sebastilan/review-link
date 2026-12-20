@@ -1,0 +1,29 @@
+/* 审阅页批注层样式:底栏、底部面板、选字按钮、提示;手机优先 */
+[data-rl]{cursor:pointer;transition:background .15s;border-radius:4px}
+[data-rl]:hover{background:rgba(37,99,235,.06)}
+[data-rl].rl-has{background:rgba(37,99,235,.10);box-shadow:inset 3px 0 0 #2563eb}
+.rl-ui{font:500 15px/1.5 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;box-sizing:border-box}
+#rl-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#fff;color:#1f2328;display:flex;
+ align-items:center;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));
+ box-shadow:0 -2px 14px rgba(0,0,0,.10);border-top:1px solid #e5e7eb}
+#rl-bar b{color:#2563eb}
+#rl-hint{flex:1;font-size:14px}
+#rl-bar button,#rl-panel button,#rl-selbtn{border:0;border-radius:10px;padding:10px 16px;font:600 15px system-ui,sans-serif;
+ cursor:pointer;background:#2563eb;color:#fff}
+#rl-bar button:disabled{background:#cbd5e1;cursor:default}
+#rl-panel{position:fixed;left:0;right:0;bottom:0;z-index:2147483001;background:#fff;display:none;max-height:75vh;overflow:auto;
+ border-radius:14px 14px 0 0;border-top:2px solid #2563eb;box-shadow:0 -6px 24px rgba(0,0,0,.18);
+ padding:12px 14px calc(14px + env(safe-area-inset-bottom,0px))}
+#rl-quote{color:#475569;font-size:14px;background:#f1f5f9;border-radius:8px;padding:8px 10px;margin-bottom:10px;
+ max-height:84px;overflow:hidden}
+#rl-text{width:100%;box-sizing:border-box;min-height:84px;border:1px solid #cbd5e1;border-radius:10px;padding:10px 12px;
+ font:16px/1.5 system-ui,sans-serif;resize:vertical;outline:none}
+#rl-text:focus{border-color:#2563eb;box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+.rl-acts{display:flex;gap:10px;margin-top:10px;align-items:center}
+#rl-panel .rl-gray{background:#f1f5f9;color:#475569}
+#rl-selbtn{position:fixed;right:14px;bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:2147483000;display:none;
+ box-shadow:0 4px 14px rgba(37,99,235,.35)}
+#rl-tip{position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:2147483002;background:#111827;color:#fff;
+ padding:10px 16px;border-radius:9px;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw}
+#rl-tip.rl-show{opacity:.95}
+body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px)) !important}
